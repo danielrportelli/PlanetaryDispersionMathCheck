@@ -26,10 +26,11 @@ jobs:
           auto-config: false
           use-mathlib-cache: true
 
-      - name: Verify all four Lean proof files
+      - name: Verify all five Lean proof files
         run: |
           set -e
           lake env lean GasNormalisation.lean
           lake env lean PlanetaryDispersionThermodynamics.lean
           lake env lean PlanetaryDispersionAudioMappings.lean
           lake env lean PlanetaryDispersionPowerLawChecks.lean
+          lake env lean PlanetaryDispersionTimingMidi.lean
